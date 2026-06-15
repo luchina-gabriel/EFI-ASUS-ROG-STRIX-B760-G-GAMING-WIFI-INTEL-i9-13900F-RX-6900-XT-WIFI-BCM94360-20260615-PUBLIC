@@ -1,5 +1,7 @@
 # Hackintosh, Asus ROG Strix B760-G Gaming WIFI, Intel Core i9 13900F, AMD Radeon RX 6900 XT and BCM94360CD AirDrop - RPCore 1.0.1 + macOS Tahoe 26.5.1
 
+<img width="4597" height="1392" alt="RPCore v1 0 1 - WiFi Activated" src="https://github.com/user-attachments/assets/6dfcdfac-e8f1-48c5-a532-09ffd73b790d" />
+
 # Basic Information
 
 **macOS**: macOS Tahoe (26.5.1)
